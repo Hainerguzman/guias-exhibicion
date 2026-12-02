@@ -682,7 +682,7 @@ async function downloadAllPDF() {
     master.setFontSize(16); master.setFont('helvetica','bold');
     master.text(g.code,MARGIN+4,26.5);
     master.setFontSize(11); master.setFont('helvetica','normal');
-    master.text(g.name.toUpperCase(),MARGIN+44,26.5);
+    master.text((g.name||'').toUpperCase(),MARGIN+44,26.5);
     var y=40;
     for(var j=0;j<pisoKeys.length;j++){
       var piso=pisoKeys[j], prods=g.pisos[piso];
